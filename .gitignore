@@ -3,3 +3,8 @@ compass_app_log.txt
 /node_modules/
 /.sass-cache/
 /.wire/
+.vercel
+node_modules/
+*.bak
+*.log
+__pycache__/
